@@ -1,0 +1,15 @@
+class_q3_x5.json: 2080 (flag, line) triples, 0 violations
+class_q5_x10.json: 29016 (flag, line) triples, 0 violations
+class_q5_x12.json: 29016 (flag, line) triples, 0 violations
+class_q5_x13.json: 29016 (flag, line) triples, 0 violations
+class_q3_x5.json: 520 flags, 0 violations
+class_q5_x10.json: 4836 flags, 0 violations
+class_q5_x12.json: 4836 flags, 0 violations
+class_q5_x13.json: 4836 flags, 0 violations
+class_q3_x5.json: 520 flags, 0 violations
+class_q5_x10.json: 4836 flags, 0 violations
+class_q5_x12.json: 4836 flags, 0 violations
+class_q5_x13.json: 4836 flags, 0 violations
+E*(q-1) + (q*Phi - (q^2-1)(Dk+Dt)) = -2*Dk*q**2 + 2*Dk - 2*Dt*q**2 + 2*Dt + 4*d**2*q**4 - 4*d**2*q**2 - 8*d*n_H*q**3 + 8*d*n_H*q - 4*d*q**5 + 8*d*q**3*x + 4*d*q**3 - 8*d*q*x + 8*n_H**2*q**2 - 8*n_H**2*q - 8*n_H*q**2*x + 8*n_H*q*x + 4*q**5*x - 4*q**4*x - 4*q**3*x**2 + 4*q**2*x**2
+E*(q-1) - (q*Phi - (q^2-1)(Dk+Dt)) = 0
+identity verified

@@ -1,0 +1,56 @@
+Defect identities and collineations of order p: the finite-sum and arithmetic core.
+
+This text states the finite-sum and arithmetic results that are formalised. Throughout q, x, a, b, s, n, u are integers or rational numbers as stated; a finite type means a finite index set with decidable equality, and sums and cardinalities are written with standard notation.
+
+Let m be a positive integer and v_1,...,v_m integers with sum S. Their spread is
+  delta(v) = sum_{i<j} (v_i - v_j)^2 = m * sum_i v_i^2 - S^2.
+
+Lemma 2.2 (second moments). Let q, x, b be rational numbers with q+1 not 0, let I be a finite type with cardinality (q+1)(q^2+1), and let y : I -> Q satisfy sum_i y_i = q(q+1)x and sum_i y_i^2 = q(q+1)x(q^2+q+1-x). Then
+  (q+1) * sum_i ((y_i + b)/(q+1))^2 = q x (q^2+q+1-x) + 2 q b x + (q^2+1) b^2.
+The same statement holds with a in place of b.
+
+Lemma 2.3 (spread). Let m be a positive integer, v : Fin m -> Z, S = sum_i v_i, and r the least non-negative residue of S modulo m. Then:
+  (i) r(m-r) <= delta(v);
+  (ii) equality holds if and only if every v_i equals floor(S/m) or floor(S/m)+1;
+  (iii) delta(v) is congruent to (m-1)S modulo 2;
+  (iv) if m = 1 then delta(v) = 0;
+  (v) if m is odd then delta(v) is even.
+
+Proposition 3.2 (pencil-defect identity). Let q, x, a, b, k_P, t_pi be rational numbers, R and Sigma finite types each of cardinality q, k : R -> Q and t : Sigma -> Q, with x = a+b, s = a + (q+1)k_P, n = b + (q+1)t_pi, and let delta be the spread over the finite index type.
+If sum_R k = b - k_P, sum_Sigma t = a - t_pi, and
+  (q+1)(k_P^2 + sum_R k^2 + t_pi^2 + sum_Sigma t^2) = a(a+q) + b(b+q),
+then (s-x)^2 + (n-x)^2 + (q+1)(delta(k)+delta(t)) = q^2 x.
+If sum_R k = b + q - k_P, sum_Sigma t = a + q - t_pi, and
+  (q+1)(k_P^2 + sum_R k^2 + t_pi^2 + sum_Sigma t^2) = a(a+q) + b(b+q) + q(q+1)^2,
+then (s-x-q)^2 + (n-x-q)^2 + (q+1)(delta(k)+delta(t)) = q^2(q^2+1-x).
+
+Proposition 3.4 (pencil-sum identities). Let M be a finite type of cardinality q+1, chi : M -> Q taking only the values 0 or 1 with sum_m chi(m) = u, and let n, B be rational numbers. Put D(m) = spread of the line defects. If
+  q n (n+q) = q u^2 + sum_M (B + q chi(m))^2 + sum_M D(m),
+then sum_M D(m) = q n (n+q) - q u^2 - (q+1-u)B^2 - u(B+q)^2.
+The same statement holds with s in place of n.
+
+Theorem 4.1 (elation-defect identity, elimination step). Let q, x, n_H, d, Dk, Dt be rational numbers with q and q+1 nonzero, and set N0 = q^2+q+1. Suppose the two decomposition equations hold:
+  (q x (N0-x) + 2 q n_H x + (q^2+1) n_H^2)/(q+1) - n_H(n_H+q)
+    = q(n_H-d)^2 + (x + (q+1)d - n_H - d)(2(n_H-d)+q) + Dk/q,
+and
+  (q x (N0-x) + 2 q (x-n_H) x + (q^2+1)(x-n_H)^2)/(q+1)
+    - [ (x+(q+1)d-n_H)((x+(q+1)d-n_H)+q) - 2d((q+1)(x-n_H)+qd) - N0 d^2 ]
+    = q(x-n_H)^2 + (n_H-d)(2(x-n_H)+q) + Dt/q.
+Then
+  (q-1)((x+(q+1)d-n_H)-n_H)^2 + (q+1)((q-1)d-q^2+x)^2 - q^2(2x^2 - 2(q^2+1)x + q^2(q+1))
+    = (q^2-1)/q * (Dk + Dt).
+
+Theorem 5.3(a) (p-adic congruences). Let p be an integer and f a natural number. If p^f divides q, k_P - b and t_pi - a, and x = a+b, s = a+(q+1)k_P, n = b+(q+1)t_pi, u = k_P+t_pi, then p^f divides s - x, n - x and u - x. Also: if p^f divides q, b_1 = b + q*c - k_P as an integer sum of orbit values, i.e. b_1 = p^f * M, then p^f divides k_P - b.
+
+Corollary 5.5 arithmetic. Let p be an integer and f a natural number.
+(i) If p^f divides n_H and p^f divides n_H - x, then p^f divides x.
+(ii) If p^f divides q, c is 0 or 1, and p^f divides x(q^2+q+1) - c, then p^f divides x or p^f divides x - 1.
+
+Lemma 5.1 (invariant subspaces of exp(aN)). Let K be a field in which 2 and 3 are nonzero, V a K-vector space, N : End_K(V) a linear endomorphism with N^4 = 0, and a in K nonzero. Define exp(aN) = 1 + a N + (a^2/2) N^2 + (a^3/6) N^3. For a K-subspace S of V, S is invariant under exp(aN) (every x in S has exp(aN)x in S) if and only if S is invariant under N.
+
+Lemma 6.1 arithmetic, outside branch. Let q, u, x, y, D be integers with q >= 5, 0 <= u <= 2, x = u + q y, (u-y)^2 + D^2 = 2u + 2qy, and D^2 <= (u+y)^2. Then x <= 2 or q^2 <= x.
+
+Lemma 6.1 arithmetic, mixed branch. Let q, s, n, u, x be integers with q >= 5 and q odd, 0 <= s, n <= q^2+q+1, 1 <= u <= q, s+n = x+(q+1)u, and both homogeneous-line equations hold:
+  (s-x)^2 + (n-x)^2 = q^2 x,
+  (s-x-q)^2 + (n-x-q)^2 = q^2 (q^2+1-x),
+and q divides s-x and n-x. Then x = (q^2+1)/2, u = (q+1)/2, and either (s = (q+1)/2 and n = q^2+(q+1)/2) or (s = q^2+(q+1)/2 and n = (q+1)/2).

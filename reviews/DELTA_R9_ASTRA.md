@@ -1,0 +1,3 @@
+**Verdict: minor revision** — One wording issue remains in the description of the coupled type-(4) test; it does not affect any reported count.
+
+**F1 (minor) — Section 7, `test_4c`.** The threshold rule is now clear, but “attainable orbit spreads” describes \(V_\ell\) as exact even in the bounds branch. An actual spread satisfies \(\delta \equiv -S^2 \pmod{\mathrm{cnt}}\), which the interval and parity checks need not enforce. Replace “attainable orbit spreads” with “candidate orbit spreads returned by `line_options`.” All reported type-(4) rows have \(m\le 7\), so their orbit spread sets are exact.

@@ -1,0 +1,39 @@
+LEANCHECK orderpcolllean Mon Dec 21 05:15:59 PM UTC 2026
+PASS (22 declarations, standard axioms only)
+ok pencil_defect_zero rejected
+ok pencil_defect_one rejected
+ok elation_defect rejected
+ok regular_unipotent rejected
+ok fixed_pencil_mixed rejected
+ok invariant_exp rejected
+ALL 6 TAMPERING TESTS REJECTED
+2026-12-21 17:16:47 step2b 10/27
+2026-12-21 17:22:46 step2b 20/27
+2026-12-21 17:27:16 layer 8b: 0 witness links, 0 rejected claims
+2026-12-21 17:27:16 ALL DONE
+
+see inventory.md for the definition table
+GAPCHECK DONE
+linter (library): 0 warnings in 4 files
+linter (scratch): 0 warnings in 0 files
+| check | result |
+|---|---|
+| gate (layer 1) | PASS (22 declarations, standard axioms only) |
+| tamper (layer 2) | 6/6 planted defects rejected, ALL TAMPERING TESTS REJECTED |
+| baseline build | 4 of 4 files ok |
+| conclusion mutations (layer 4) | **84/85 rejected** (84 by error, 0 by timeout/heartbeat); 1 SURVIVED, 0 unattributed |
+| contradiction probe (layer 5) | 0 contradictory, 25 probed ok — no-hyp 2 |
+| satisfiability (layer 8) | 20/27 certified [14 with hypotheses, 6 hypothesis-free binders, 0 closed], 7 unresolved, 0 stmt-invalid |
+| satisfiability by linked hand-written witness (layer 8b, separate) | 0 theorems linked (0 not certified by layer 8); 0 rejected claims; layer 8 + 8b: 20/27 credited, 7 unresolved |
+| hypothesis ablation (layer 6) | 87 needed, **2 unused**, 0 skipped, 0 timeout; bad controls 0 |
+| linter, library (layer 7) | 0 warnings in 4 files |
+| linter, scratch (layer 7) | 0 warnings in 0 files |
+| bridge inventory (layer 9) | 3 notions, 0 has-bridge, 3 NO-BRIDGE (see inventory.md) |
+
+unused hypotheses (check each by hand): `elation_defect_identity`: (hq : q ≠ 0), `fixed_pencil_mixed_arith`: (hq : 5 ≤ q)
+
+mutation survivors (classify by hand): `fixed_pencil_outside_arith` [lit2->3@9] 
+
+satisfiability not certified (recorded as unresolved, not success): `moment_k` (unresolved), `moment_t` (unresolved), `pencil_defect_identity_zero` (unresolved), `pencil_defect_identity_one` (unresolved), `elation_defect_identity` (unresolved), `fixed_pencil_mixed_arith` (unresolved), `invariant_subspaces_exp` (unresolved)
+== REPORT <compute-host>/orderpcoll/leancheck/reports/orderpcolllean_20261221_171559.md
+LEANCHECK DONE Mon Dec 21 05:37:26 PM UTC 2026

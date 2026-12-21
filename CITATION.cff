@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you cite this deposit, please cite the paper."
+title: "Defect identities and collineations of order p of Cameron–Liebler line classes of PG(3, p^h), with a Lean 4 arithmetic core"
+authors:
+  - family-names: Bald
+    given-names: Josh
+    orcid: "https://orcid.org/0009-0002-1317-6489"
+date-released: 2026-12-21
+version: "1.0.0"
+repository-code: "https://github.com/jpbald93/collineations-order-p-cameron-liebler-line-classes-pg3ph"
+license: CC-BY-4.0
+type: software
+abstract: >-
+  A Cameron–Liebler line class of PG(3, q) with parameter x has integer
+  point and plane potentials satisfying two exact identities: a
+  pencil-defect identity for every flag and line of its pencil, and an
+  elation-defect identity for every flag. When a collineation acts
+  regularly the defects vanish and the identities give the homogeneity
+  equations behind the classification for q prime; a third pair splits
+  the defect of a pencil between points and planes. For q = p^h the
+  identities carry p-adic information: a root group of order p^f
+  stabilising the class makes the defect on each p^f-homogeneous line
+  p^{2f} times a sum of squared differences, and the numbers of class
+  lines through the fixed point and in the fixed plane are congruent to x
+  modulo p^f. The paper deduces that for every odd q the full root groups
+  of order q of types (2,1,1) and (2,2) stabilise only trivial classes,
+  that those of type (3,1) force x = (q^2+1)/2 for q >= 5, and those of
+  type (4) force q = 1 (mod 4) and an explicit quadratic condition; no
+  unipotent radical of a proper parabolic stabilises a non-trivial class.
+  A finite local test is evaluated exactly for q in {9,25,27,49,81} and
+  q = 243, leaving 10 type-(2,2) and 69 type-(3,1) survivors at q = 81,
+  p^f = 27. The deposit carries the paper in house format, the Lean 4
+  project, the fresh reproduction of the supplement, the prior-art gate,
+  the overlapping reviews with their triage, and the layer 13 blind
+  re-formalisation.

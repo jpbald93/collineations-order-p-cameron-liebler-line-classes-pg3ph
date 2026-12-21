@@ -1,0 +1,5 @@
+**Verdict: minor revision** Two reporting details remain; neither calls for a change to the survivor counts.
+
+**F1 (minor) — Sections 1.4 and 7 (`test_22c`), Table 2 caption.** The text still uses `FEASIBLE` as though it were the raw CP-SAT status for every successful call. On a pure feasibility model, CP-SAT normally returns `OPTIMAL` when it finds a witness. Distinguish the model verdict from the status: a parameter survives if at least one eligible model returns a witness (`OPTIMAL` or `FEASIBLE`), and is rejected if every candidate is filtered out or its model returns `INFEASIBLE`. The separate statement that no local-test call returned `UNKNOWN` is clear.
+
+**F2 (minor) — Section 10.2(f).** The enumeration domain is missing \(p\ge 5\). The five nonempty and nine empty cases exhaust the proper prime powers \(q=p^h\le 1400\) **with \(p\ge 5\)**, not all proper prime powers in that range. Restore the restriction from Table 1.

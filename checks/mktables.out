@@ -1,0 +1,29 @@
+checks: all ok
+(9, 1, 'el') 45
+(9, 1, '22') 21
+(9, 1, '31') 31
+monotonicity (survivors at f subset of survivors at f-1):
+9 2 22 extra: 0 []
+9 2 31 extra: 0 []
+9 2 el extra: 0 []
+25 2 22 extra: 0 []
+25 2 31 extra: 0 []
+25 2 4 extra: 0 []
+25 2 el extra: 0 []
+27 2 22 extra: 0 []
+27 2 31 extra: 0 []
+27 2 el extra: 0 []
+27 3 22 extra: 0 []
+27 3 31 extra: 0 []
+27 3 el extra: 0 []
+49 2 22 extra: 0 []
+49 2 31 extra: 0 []
+49 2 4 extra: 0 []
+49 2 el extra: 0 []
+81 3 22 extra: 0 []
+81 3 31 extra: 0 []
+81 3 el extra: 0 []
+81 4 22 extra: 0 []
+81 4 31 extra: 0 []
+81 4 el extra: 0 []
+type (4) values for ['121', '125', '169', '625', '841'] ; none for [25, 49, 289, 343, 361, 529, 961, 1331, 1369]

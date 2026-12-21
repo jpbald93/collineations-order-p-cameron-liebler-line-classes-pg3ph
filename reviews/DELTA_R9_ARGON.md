@@ -1,0 +1,3 @@
+**Verdict: accept** — All findings from r8 and earlier rounds have been cleanly resolved, and no new errors or regressions were introduced.
+
+No remaining findings. Checked Astra r8 F1 (CP-SAT OPTIMAL/FEASIBLE vs INFEASIBLE status wording in §1.4, Table 2 caption, and §7), Astra r8 F2 (`line_options` spread-set threshold rule in §7 `test_22c` and `test_4c`), and Fable 5.2 r8 F1 (`u4_values` enumeration domain in §10.2(f)).

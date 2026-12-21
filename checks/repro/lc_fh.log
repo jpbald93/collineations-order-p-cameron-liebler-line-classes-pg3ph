@@ -1,0 +1,6 @@
+q=9 p^f=3^1 type 31c: 25 survive: [16, 17, 20, 21, 22, 25, 26, 30, 32, 36, 37, 40, 41, 42, 45, 46, 50, 52, 56, 57, 60, 61, 62, 65, 66]
+q=9 p^f=3^2 type 31c: 1 survive: [41]
+q=25 p^f=5^2 type 31c: 1 survive: [313]
+q=27 p^f=3^3 type 31c: 1 survive: [365]
+q=49 p^f=7^2 type 31c: 1 survive: [1201]
+q=81 p^f=3^4 type 31c: 1 survive: [3281]

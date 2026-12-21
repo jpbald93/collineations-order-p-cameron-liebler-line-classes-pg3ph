@@ -1,0 +1,13 @@
+**Verdict: minor revision** — The remaining issues concern the scope of several statements and the description of the checks; none requires changing a theorem conclusion or a reported survivor count.
+
+**F1 (minor) — Section 1, prime-field overview.** The introduction attributes regular action on both the points and the planes of the same line to all four Jordan types. This is false for an elation with centre \(C\) and axis \(H\): every invariant line either lies in \(H\), so its points are fixed, or passes through \(C\), so every plane through it is fixed. Restrict the two-sided statement to the non-elation types and describe the elation actions as one-sided, as in Theorem 5.4.
+
+**F2 (minor) — Remark 6.2.** The condition \(b\ne0\) does not suffice for type \((2,2)\). The nilpotent part is \((a+b)E_{13}+bE_{24}\), which has rank one when \(a=-b\ne0\). The example itself works: give the witnesses \((a,b)=(1,0)\) for type \((2,1,1)\) and \((0,1)\) for type \((2,2)\).
+
+**F3 (minor) — Section 1.4, rerun coverage.** “The basic and coupled local tests for every listed \((q,f,\mathrm{type})\) for which a count is printed” still implies that both tests were rerun if either count is printed. Table 2 has `2117 / n.c.` for \(q=81,\ p^f=9\), type \((2,2)\), and the reverse situation at \(q=243\). Use Section 10.2(e)’s wording: “every individual test for which Table 2 prints a count.”
+
+**F4 (minor) — Lemma 5.1, proof.** The factorisation is now properly split, but the subsequent sentence still states \(T-T^2/2+T^3/3=aN\) “in general.” The last term is undefined in characteristic three even when \(T^3=0\). Change “in general” to “when \(p\ge5\)”; the preceding quadratic identity already covers \(p=3\).
+
+**F5 (minor) — Sections 1.2 and 6.2, novelty summary.** Both summaries still list “and Corollary 1.2” as a separate new point after the type-\((2,2)\) exclusion. As Sections 10.3 and 11 now explain, that exclusion is the corollary’s new assertion; its parabolic and Sylow consequences already follow from the prior elation exclusion. Remove the separate novelty item or qualify it accordingly.
+
+**F6 (minor) — Section 7, Checks.** The final sentence cites Remark 3.3 for the explicit-class checks of the *pencil-sum* identities. That remark reports the single-line check of Proposition 3.2. The pencil-sum checks are reported immediately after Proposition 3.4 and in Section 10.2(c).

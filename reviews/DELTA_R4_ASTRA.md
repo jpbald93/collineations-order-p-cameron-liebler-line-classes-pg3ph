@@ -1,0 +1,7 @@
+**Verdict: minor revision** — Three wording corrections remain; none changes a theorem or a reported survivor count.
+
+**F1 (minor) — §1, introduction.** “Lines through the centre other than the axis” compares a line with a plane, and “planes through lines of the axis” includes lines through the centre, where the asserted regular action fails. Use the sets from Theorem 5.4: the points of \(\ell\setminus\{C\}\) for \(\ell\) through \(C\) but not contained in \(H\), or the planes other than \(H\) through \(j\subset H\) with \(C\notin j\). Restrict the next sentence about constant potentials and the homogeneous pencil equation to the two-sided, non-elation case.
+
+**F2 (minor) — Remark 6.2.** The announced witnesses are absent from the revised text. The nilpotent part is \((a+b)E_{13}+bE_{24}\), so \(b\ne0\) does not suffice for type \((2,2)\): taking \(a=-b\) gives rank one. Replace the parentheticals with \((a,b)=(1,0)\) for type \((2,1,1)\) and \((0,1)\) for type \((2,2)\).
+
+**F7 (minor) — §§8 and 11, prior-art boundary.** Section 8 describes exclusions of groups of order **9**, but §11 calls them “order-3 exclusions.” Excluding a full group does not exclude stabilisation by one of its order-3 subgroups. Identify \(U\) in §8 as the full group of type \((3,1)\) to which the \(x=41\) condition applies, and describe the cited results in §11 as full-group exclusions. The exclusion of \(E(C,H)\) likewise does not by itself settle the case of a single order-3 elation.

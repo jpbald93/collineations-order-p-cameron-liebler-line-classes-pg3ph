@@ -1,0 +1,28 @@
+**Verdict: minor revision**  
+The main results do not need to be restated, but several summaries still claim more than the proofs or reported computations establish.
+
+1. **F1 (minor) — Section 7, “Checks.”** The survivor-nesting finding remains: “as they must be” still invokes subgroup containment to justify nesting of the *computed lists*. A witness to a relaxed test need not come from a class. State that nesting was verified for every adjacent pair of levels for which both lists were computed; reserve the subgroup argument for parameters realised by actual invariant classes.
+
+2. **F2 (minor) — Abstract.** The type \((3,1)\) and type \((4)\) conclusions omit Theorem 1.1’s non-triviality hypothesis. As written, even the empty class contradicts the asserted restriction on \(x\). Introduce both clauses with “for a non-trivial class.”
+
+3. **F3 (minor) — Sections 1.1 and 5, root-group definition.** Section 1.1 still asserts \(|U_A|=p^f\) for an arbitrary nilpotent \(N\), which is false for \(N=0\), and does not impose the characteristic restriction when \(N^3\ne0\). Section 5 supplies those hypotheses, but its opening exponential and the first factorisation in Lemma 5.1 still use \(1/6\) before separating characteristic three. State the hypotheses at first use and define the exponential piecewise. For \(N^3=0\), the factorisation is \(T=aN(I+(a/2)N)\); the corrected degree-two logarithm then applies as printed.
+
+4. **F4 (minor) — Sections 1.1 and 7, defect terminology.** Section 1.1 still says without qualification that “the defects above become” \(p^{2f}\) times orbit spreads. This requires that \(U_A\) stabilise the class and act on the particular sets entering the defect as specified in Theorems 5.3 or 5.4. Also, the paragraph after Remark 7.3 still calls the \(q\) lines at each type \((2,2)\) flag “homogeneous” when \(m=3\). Use “\(p^f\)-homogeneous”: their defects need not vanish.
+
+5. **F5 (minor) — Lemma 6.1, mixed-branch bounds.** The parenthetical “equivalently” is incorrect as a statement about the displayed inequalities. From \(0\le s,n\le N_0\) and \(\max(s,n)-u\le q^2\) alone one does not get \(s,n\ge u\). State \(0\le s-u,n-u\le q^2\) directly: both differences count class lines outside the common pencil. This supplies the bounds used in the argument for \(|D|\).
+
+6. **F6 (minor) — Sections 1.4, 7 and 10.2(e), computation coverage.** The claim that the basic and coupled tests were rerun for *every* listed triple, explicitly including \(q=243\), conflicts with Table 2. At \(q=243\) only coupled counts are reported, and at \(q=81,p^f=9\) the coupled \((2,2)\) entry was not run. Say “every individual test for which a count is printed.” Likewise, distinguish the mathematical reason the Bruen–Drudge parameter must survive from the numerical check on the levels actually run.
+
+7. **F7 (minor) — Section 10.2, evidence classification.** The final sentence counts the two `UNKNOWN` orbit-model trials as “independent algorithmic checks.” Neither produced a witness nor proved infeasibility, so neither validates a local-test outcome. Describe them as inconclusive trials of a different model; identify the stored-class checks as checks of the identities, not of the survivor lists.
+
+8. **F8 (minor) — Sections 6, 10.3 and 11, Corollary 1.2.** The parabolic conclusion does not use the new type \((2,2)\) exclusion. The proof exhibits a full elation group even in the line-parabolic radical, so the prior elation exclusion alone gives the parabolic and Sylow conclusions. Attribute those consequences accordingly and identify the type \((2,2)\) exclusion as the separate new assertion of the corollary.
+
+9. **F9 (minor) — Section 6, elation case of Theorem 1.1.** “The right side there is negative” points to the displayed Theorem 4.1, whose right side is \(((q^2-1)/q)W=0\) in this case. It is \(q^2(2x^2-2(q^2+1)x+q^2(q+1))\) that is negative after rearrangement. Name that term or refer to the rearranged equation in Remark 4.2.
+
+10. **F10 (minor) — Remark 6.2.** The example \(\{I+aN_1+bN_2\}\) specifies neither coefficient domains giving order \(q\) nor conditions ensuring closure. Different Jordan types do not suffice. For a concrete example take \(q=p^2\), \(a,b\in\mathrm{GF}(p)\), \(N_1=E_{13}\) and \(N_2=E_{13}+E_{24}\). All products \(N_iN_j\) vanish, the two matrices are independent, and the resulting order-\(q\) group contains elements of two different Jordan types.
+
+11. **F11 (minor) — Section 7, printed basic test.** In the type \((2,2)\) bullet, \(u\) denotes both a point of \(\ell_0\) and the integer in the newly added bound \(0\le u-c_0\le q\). Index by \(R\in\ell_0\) and write \(u_R=p(R,\Pi_R)\), so the bound and the number of \(p^f\)-homogeneous class lines are unambiguous. Also define \(E\) explicitly as the right-hand side of the applicable identity in Theorem 5.3(c) minus its two squared count terms; the cited identity does not itself name an \(E\).
+
+12. **F12 (minor) — Sections 9.4 and 11; References.** Section 11 says no Table 1 value is known or excluded for the prescribed stabiliser, whereas Section 9.4 leaves possible exclusions by “[GM18]” unresolved, and that reference is absent from the bibliography. Supply the reference and identify any values whose status it settles, or restrict the claim to what the table establishes: these values are not excluded by Theorem 1.1(b).
+
+13. **F13 (minor) — Section 11, search coverage.** “They index the author’s Zenodo records” attributes Zenodo indexing to arXiv as well as OpenAlex. Distinguish Zenodo records found through OpenAlex or consulted directly from manuscripts deposited on arXiv; an arXiv search does not itself search Zenodo deposits.
