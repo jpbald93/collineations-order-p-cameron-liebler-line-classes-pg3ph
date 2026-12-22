@@ -52,7 +52,7 @@ Unpacked fresh from `order-p-collineations-v0.2.zip` (54 files; SHA-256 in
    shipped `lt4_q49.log` and with the paper). Both q = 243 logs are byte-identical to the shipped
    ones. No table or list in the paper changes. Details in `checks/REPRO_NOTES.md`.
 
-## 3. Layers 10–13
+## 3. Layers 10–15
 
 - Layer 10: `LAYER10_BRIDGES.md`; bridge lemmas `delta_fin` and `spread_cast` on the gate's REQUIRED
   list; the finite-sum hypotheses are the recorded bridge to the geometry.
@@ -69,3 +69,17 @@ The labels of every numbered result are the table in Section 10.3 of PAPER.md; t
 Lean declarations is `STATEMENT_SHEET.md`. Learned statements are finite-sum/arithmetic cores with the
 stated incidence hypotheses, not the geometry of collineations; the paper says so in Sections 1.4, 1.5
 and 10.
+
+## 5. Layers 14 and 15 (2026-12-22)
+
+Run on the final r10 text (`PAPER.md` sha256 `db80d95a…`, 21 pp). `LAYER14.md` is the restatement
+audit: every numbered statement (Theorem 1.1 (2,1,1), (2,2), (3,1), (4); Corollary 1.2; Proposition
+2.1; Lemmas 2.2, 2.3, 5.1, 6.1; Propositions 3.2, 3.4; Theorem 4.1; Theorem 5.3; Theorem 5.4;
+Corollary 5.5; Definitions 3.1, 5.2; Remarks 3.3, 4.2, 5.6, 6.2, 7.3; Table 1–2; Computational results
+7.1, 7.2, 8.1; §8 runs) against its Lean declaration, [B-coll] statement, prose proof or reproduced
+computation, with the arithmetic recomputed (Table 1 enumeration for proper prime powers ≤ 1400,
+`adm.` counts 45/333/387/669/3357/22503, the Remark 7.3 values, the list lengths against Table 2).
+`LAYER15_CLAIMS.md` is the claim-by-claim table from `GATE.md` (REFRAME; 3 `EXISTS-FULL` — Theorem 1.1
+(2,1,1) = [B-coll, Thm 4.1], (3,1) = [B-coll, Rem 4.4], Prop 2.1 = [B-coll, Prop 2.2]; 10
+`EXISTS-PARTIAL`; 10 `NONE-FOUND`). No mathematical finding; the Lean tree and the paper text are
+unchanged (the frozen §10 names layers 0–13; adding 14–15 there would be a text edit and a PDF rebuild).

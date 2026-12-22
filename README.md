@@ -13,8 +13,8 @@ supplement, the verification records, the review record and the layer-13 blind r
 - `GATE.md`, `SCOUT.md` — the stage-0 prior-art gate on the frozen claim sheet (decision REFRAME).
 - `VERIFICATION.md` — what was formalised in Lean, what was reproduced by independent computation, the
   battery and gate rows, and what was not re-run.
-- `LAYER10_BRIDGES.md`, `LAYER11_ANCHORS.md`, `LAYER13_BLIND.md` — layer records; `REVIEW_TRIAGE.md` is
-  the review record.
+- `LAYER10_BRIDGES.md`, `LAYER11_ANCHORS.md`, `LAYER13_BLIND.md`, `LAYER14.md`, `LAYER15_CLAIMS.md` — layer
+  records; `REVIEW_TRIAGE.md` is the review record.
 - `lean/` — the Lean project at the pinned commit (`OrderPColl.lean`, `OrderPColl/Core.lean`,
   `FixedPencils.lean`, `RootGroup.lean`, `Bridge.lean`, `lakefile.toml`, `lake-manifest.json`,
   `lean-toolchain`, `gate.sh`, `tests/tamper.sh`). No build artefacts or git history are shipped.
